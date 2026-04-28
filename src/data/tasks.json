@@ -1,0 +1,52 @@
+
+  [
+    {
+      "id": 101,
+      "title": "Database Schema Design",
+      "description": "Finalize the PostgreSQL schema for user authentication and role-based access control.",
+      "status": "completed",
+      "priority": "high",
+      "assignee": {
+        "name": "Sarah Chen",
+        "email": "sarah.c@company.io"
+      },
+      "tags": ["backend", "database"],
+      "due_date": "2026-04-25"
+    },
+    {
+      "id": 102,
+      "title": "API Documentation",
+      "description": "Generate Swagger/OpenAPI documentation for the core endpoints.",
+      "status": "in-progress",
+      "priority": "medium",
+      "assignee": {
+        "name": "Marcus Thorne",
+        "email": "m.thorne@company.io"
+      },
+      "tags": ["docs", "api"],
+      "due_date": "2026-05-02"
+    },
+    {
+      "id": 103,
+      "title": "Fix Header Responsiveness",
+      "description": "The navigation bar collapses incorrectly on mobile devices between 320px and 480px width.",
+      "status": "todo",
+      "priority": "high",
+      "assignee": null,
+      "tags": ["frontend", "bug"],
+      "due_date": "2026-04-30"
+    },
+    {
+      "id": 104,
+      "title": "Quarterly Security Audit",
+      "description": "Review dependency vulnerabilities and update outdated packages.",
+      "status": "todo",
+      "priority": "low",
+      "assignee": {
+        "name": "Elena Rodriguez",
+        "email": "elena.r@company.io"
+      },
+      "tags": ["security", "maintenance"],
+      "due_date": "2026-05-15"
+    }
+  ]
